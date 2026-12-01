@@ -112,7 +112,7 @@
 | [PPL](PPL-2026-12-02.md) | [PPL](PPL-2026-12-02.md) | <span class="verdict-sort">2</span><span class="verdict verdict-nobuy">매수불가</span> <span class="verdict-reason">(기준미달)</span> | 1 | 2/7 | 2026-12-02 |
 | [PSA](PSA-2026-12-02.md) | [Public Storage](PSA-2026-12-02.md) | <span class="verdict-sort">0</span><span class="verdict verdict-buy">매수</span> | 2 | 7/7 | 2026-12-02 |
 | [PSX](PSX-2026-12-02.md) | [Phillips 66](PSX-2026-12-02.md) | <span class="verdict-sort">0</span><span class="verdict verdict-buy">매수</span> | 2 | 6/7 | 2026-12-02 |
-| [PYPL](PYPL-2026-12-02.md) | [PayPal](PYPL-2026-12-02.md) | <span class="verdict-sort">0</span><span class="verdict verdict-buy">매수</span> | 2 | 7/7 | 2026-12-02 |
+| [PYPL](PYPL-2026-12-02.md) | [PayPal](PYPL-2026-12-02.md) | <span class="verdict-sort">0</span><span class="verdict verdict-buy">매수</span> | 2 | 6/7 | 2026-12-02 |
 | [QCOM](QCOM-2026-12-02.md) | [Qualcomm](QCOM-2026-12-02.md) | <span class="verdict-sort">9</span><span class="verdict verdict-nobuy">매도후보</span> | 3 | 3/7 | 2026-12-02 |
 | [RDW](RDW-2026-12-02.md) | [RedWire](RDW-2026-12-02.md) | <span class="verdict-sort">9</span><span class="verdict verdict-nobuy">매도관찰</span> | 4 | 2/7 | 2026-12-02 |
 | [REGN](REGN-2026-12-02.md) | [Regeneron Pharmaceuticals](REGN-2026-12-02.md) | <span class="verdict-sort">0</span><span class="verdict verdict-buy">매수</span> | 2 | 6/7 | 2026-12-02 |

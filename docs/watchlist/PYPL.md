@@ -22,7 +22,7 @@ related:
 
 <div class="m-sum m-sum--buy"><div class="m-sum__top"><span class="m-sum__px">$59.64</span><span class="verdict verdict-buy">매수</span></div><div class="m-sum__sub">12-02 기준</div><div class="m-lv3"><div><span>손절</span><b>$56.41</b><em class="m-neg">-5.4%</em></div><div><span>목표</span><b>$75.77</b><em class="m-pos">+27.1%</em></div></div></div>
 
-<div class="m-box m-checks"><div class="m-ck m-ck--ok"><i>✓</i><span>상승 추세</span></div><div class="m-ck m-ck--ok"><i>✓</i><span>상승 조건 7개 중 7개 <small>(5개 이상이면 매수)</small></span></div><div class="m-ck m-ck--warn"><i>!</i><span>오래된 신호 <small>(추격 비추천)</small></span></div></div>
+<div class="m-box m-checks"><div class="m-ck m-ck--ok"><i>✓</i><span>상승 추세</span></div><div class="m-ck m-ck--ok"><i>✓</i><span>상승 조건 7개 중 6개 <small>(5개 이상이면 매수)</small></span></div><div class="m-ck m-ck--warn"><i>!</i><span>오래된 신호 <small>(추격 비추천)</small></span></div></div>
 
 <p class="m-more"><a href="../../snapshots/PYPL-2026-12-02/">자세한 분석 ›</a></p>
 
