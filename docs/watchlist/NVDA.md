@@ -19,11 +19,11 @@ related:
 
 # NVDA NVIDIA
 
-<div class="m-sum m-sum--sell"><div class="m-sum__top"><span class="m-sum__px">$138.81</span><span class="verdict verdict-sell">매도관찰</span></div><div class="m-sum__sub">12-05 기준</div><p class="m-why">하락 구간입니다. 새로 사지 않는 자리입니다.</p></div>
+<div class="m-sum m-sum--sell"><div class="m-sum__top"><span class="m-sum__px">$138.81</span><span class="verdict verdict-sell">매도관찰</span></div><div class="m-sum__sub">12-06 기준</div><p class="m-why">하락 구간입니다. 새로 사지 않는 자리입니다.</p></div>
 
 <div class="m-box m-checks"><div class="m-ck m-ck--no"><i>✕</i><span>하락 구간</span></div><div class="m-ck m-ck--no"><i>✕</i><span>상승 조건 7개 중 1개 <small>(5개 이상이면 매수)</small></span></div></div>
 
-<p class="m-more"><a href="../../snapshots/NVDA-2026-12-05/">자세한 분석 ›</a></p>
+<p class="m-more"><a href="../../snapshots/NVDA-2026-12-06/">자세한 분석 ›</a></p>
 
 
 ## 차트
@@ -52,25 +52,25 @@ related:
 
     | 투자자 | 비중 | 구분 | 추정 평단 |
     |--------|-----:|------|-----------|
-    | Daniel Loeb - Third Point | 7.6% | 신규 | $214 (-30%)<br>$190~$235 |
-    | Valley Forge Capital | 5.8% | 신규 | $214 (-30%)<br>$190~$235 |
-    | Chase Coleman - Tiger Global | 13.6% | 보유 | $74.05 (+103%)<br>$61.25~$87.43 |
+    | Daniel Loeb - Third Point | 7.6% | 신규 | $214 (-35%)<br>$190~$235 |
+    | Valley Forge Capital | 5.8% | 신규 | $214 (-35%)<br>$190~$235 |
+    | Chase Coleman - Tiger Global | 13.6% | 보유 | $74.05 (+87%)<br>$61.25~$87.43 |
 
     ??? note "나머지 8곳 보기"
 
         | 투자자 | 비중 | 구분 | 추정 평단 |
         |--------|-----:|------|-----------|
-        | Mairs & Power | 9.8% | 보유 | $16.60 (+807%)<br>$12.59~$20.72 |
-        | John Armitage - Egerton Capital | 8.7% | 보유 | $190 (-21%)<br>$167~$209 |
-        | Polen Capital | 7.3% | 보유 | $174 (-14%)<br>$151~$188 |
-        | Lee Ainslie - Maverick Capital | 6.8% | 보유 | $122 (+24%)<br>$104~$140 |
-        | David Tepper - Appaloosa | 6.0% | 보유 | $138 (+9%)<br>$109~$167 |
-        | Samantha McLemore - Patient Capital | 5.4% | 보유 | $92.58 (+63%)<br>$66.08~$116 |
-        | Jensen Investment Management | 4.9% | 보유 | $133 (+13%)<br>$100~$166 |
+        | Mairs & Power | 9.8% | 보유 | $16.60 (+736%)<br>$12.59~$20.72 |
+        | John Armitage - Egerton Capital | 8.7% | 보유 | $190 (-27%)<br>$167~$209 |
+        | Polen Capital | 7.3% | 보유 | $174 (-20%)<br>$151~$188 |
+        | Lee Ainslie - Maverick Capital | 6.8% | 보유 | $122 (+14%)<br>$104~$140 |
+        | David Tepper - Appaloosa | 6.0% | 보유 | $138 (+0%)<br>$109~$167 |
+        | Samantha McLemore - Patient Capital | 5.4% | 보유 | $92.58 (+50%)<br>$66.08~$116 |
+        | Jensen Investment Management | 4.9% | 보유 | $133 (+4%)<br>$100~$166 |
         | 외 1곳 | | | |
 
     <details class="stock-chart-note"><summary>2026-09-30 기준 공시(최대 45일 늦음). 참고 정보이며 매수 신호가 아닙니다 · 자세히</summary>
-    <p>2026-09-30 기준 보유를 SEC 13F 공시로 셉니다(공시 반영 2026-12-05). 분기 말 뒤 최대 45일 늦게 공개되고 매입 단가는 없습니다. 비중 1% 미만 보유는 세지 않습니다. 추정 평단은 주식이 늘어난 분기마다 그 분기 거래량 가중 평균가에 샀다고 보고 쌓은 값이고, 둘째 줄은 그 분기 최저가~최고가로 잡은 범위입니다. 괄호는 현재가 대비입니다. 그 투자자의 첫 13F 신고(가장 이르면 2013년) 전부터 들고 있던 종목은 매입가를 알 수 없어 「모름」입니다. 버크셔 실제 원가와 대조(2019~2021년)하면 장내에서 산 종목은 대부분 ±6% 안이었고, 판 뒤에는 10~16%까지 벌어졌습니다. 종목 코드가 바뀐 경우(구글→알파벳 등)는 이어서 계산합니다. 신주인수권 행사로 받은 주식은 크게 틀릴 수 있습니다. 유명 투자자 명단은 Dataroma, 집중 투자 기관은 보유 5~50종목·총액 5억 달러 이상인 기관입니다. 검증(2026-09-23, 11년 1만 건)에서 보유 기관 수는 매수 신호 성적과 무관했고, 여러 기관이 새로 산 종목은 좋은 쪽이었지만 기준에 못 미쳤습니다. 참고 정보이며 매수 신호가 아닙니다.</p></details>
+    <p>2026-09-30 기준 보유를 SEC 13F 공시로 셉니다(공시 반영 2026-12-06). 분기 말 뒤 최대 45일 늦게 공개되고 매입 단가는 없습니다. 비중 1% 미만 보유는 세지 않습니다. 추정 평단은 주식이 늘어난 분기마다 그 분기 거래량 가중 평균가에 샀다고 보고 쌓은 값이고, 둘째 줄은 그 분기 최저가~최고가로 잡은 범위입니다. 괄호는 현재가 대비입니다. 그 투자자의 첫 13F 신고(가장 이르면 2013년) 전부터 들고 있던 종목은 매입가를 알 수 없어 「모름」입니다. 버크셔 실제 원가와 대조(2019~2021년)하면 장내에서 산 종목은 대부분 ±6% 안이었고, 판 뒤에는 10~16%까지 벌어졌습니다. 종목 코드가 바뀐 경우(구글→알파벳 등)는 이어서 계산합니다. 신주인수권 행사로 받은 주식은 크게 틀릴 수 있습니다. 유명 투자자 명단은 Dataroma, 집중 투자 기관은 보유 5~50종목·총액 5억 달러 이상인 기관입니다. 검증(2026-09-23, 11년 1만 건)에서 보유 기관 수는 매수 신호 성적과 무관했고, 여러 기관이 새로 산 종목은 좋은 쪽이었지만 기준에 못 미쳤습니다. 참고 정보이며 매수 신호가 아닙니다.</p></details>
 
 
 
