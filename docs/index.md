@@ -1,6 +1,6 @@
 # 오늘
 
-<p class="m-basis">12월 6일(일) 기준</p>
+<p class="m-basis">12월 7일(월) 기준</p>
 
 <a class="m-mkt" href="fear-index/"><span>시장 분위기</span><b class="m-wrn">공포 40</b><span class="m-go">›</span></a>
 
