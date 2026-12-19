@@ -20,11 +20,11 @@ related:
 
 # PYPL PayPal
 
-<div class="m-sum m-sum--buy"><div class="m-sum__top"><span class="m-sum__px">$55.37</span><span class="verdict verdict-buy">매수</span></div><div class="m-sum__sub">12-19 기준</div><div class="m-lv3"><div><span>손절</span><b>$52.06</b><em class="m-neg">-6.0%</em></div><div><span>목표</span><b>$71.93</b><em class="m-pos">+29.9%</em></div></div></div>
+<div class="m-sum m-sum--buy"><div class="m-sum__top"><span class="m-sum__px">$55.37</span><span class="verdict verdict-buy">매수</span></div><div class="m-sum__sub">12-20 기준</div><div class="m-lv3"><div><span>손절</span><b>$52.06</b><em class="m-neg">-6.0%</em></div><div><span>목표</span><b>$71.93</b><em class="m-pos">+29.9%</em></div></div></div>
 
 <div class="m-box m-checks"><div class="m-ck m-ck--ok"><i>✓</i><span>상승 추세</span></div><div class="m-ck m-ck--ok"><i>✓</i><span>상승 조건 7개 중 5개 <small>(5개 이상이면 매수)</small></span></div><div class="m-ck m-ck--warn"><i>!</i><span>오래된 신호 <small>(추격 비추천)</small></span></div></div>
 
-<p class="m-more"><a href="../../snapshots/PYPL-2026-12-19/">자세한 분석 ›</a></p>
+<p class="m-more"><a href="../../snapshots/PYPL-2026-12-20/">자세한 분석 ›</a></p>
 
 
 ## 차트
@@ -54,7 +54,7 @@ related:
     | 투자자 | 비중 | 구분 | 추정 평단 |
     |--------|-----:|------|-----------|
     | Norbert Lou - Punch Card | 9.6% | 보유 | $67.32 (-18%)<br>$55.79~$75.56 |
-    | Lindsell Train | 6.6% | 보유 | $77.59 (-28%)<br>$64.45~$97.15 |
+    | Lindsell Train | 6.6% | 보유 | $77.59 (-29%)<br>$64.45~$97.15 |
     | Francis Chou - Chou Associates | 4.2% | 보유 | $50.69 (+9%)<br>$42.99~$62.73 |
 
     ??? note "나머지 3곳 보기"
@@ -63,10 +63,10 @@ related:
         |--------|-----:|------|-----------|
         | Yacktman Asset Management | 1.5% | 보유 | $46.53 (+19%)<br>$38.51~$60.16 |
         | First Pacific Advisors | 1.4% | 보유 | $46.23 (+20%)<br>$39.13~$57.69 |
-        | David Katz - Matrix Asset Advisors | 1.1% | 보유 | $80.99 (-31%)<br>$65.66~$107 |
+        | David Katz - Matrix Asset Advisors | 1.1% | 보유 | $80.99 (-32%)<br>$65.66~$107 |
 
     <details class="stock-chart-note"><summary>2026-09-30 기준 공시(최대 45일 늦음). 참고 정보이며 매수 신호가 아닙니다 · 자세히</summary>
-    <p>2026-09-30 기준 보유를 SEC 13F 공시로 셉니다(공시 반영 2026-12-19). 분기 말 뒤 최대 45일 늦게 공개되고 매입 단가는 없습니다. 비중 1% 미만 보유는 세지 않습니다. 추정 평단은 주식이 늘어난 분기마다 그 분기 거래량 가중 평균가에 샀다고 보고 쌓은 값이고, 둘째 줄은 그 분기 최저가~최고가로 잡은 범위입니다. 괄호는 현재가 대비입니다. 그 투자자의 첫 13F 신고(가장 이르면 2013년) 전부터 들고 있던 종목은 매입가를 알 수 없어 「모름」입니다. 버크셔 실제 원가와 대조(2019~2021년)하면 장내에서 산 종목은 대부분 ±6% 안이었고, 판 뒤에는 10~16%까지 벌어졌습니다. 종목 코드가 바뀐 경우(구글→알파벳 등)는 이어서 계산합니다. 신주인수권 행사로 받은 주식은 크게 틀릴 수 있습니다. 유명 투자자 명단은 Dataroma, 집중 투자 기관은 보유 5~50종목·총액 5억 달러 이상인 기관입니다. 검증(2026-09-23, 11년 1만 건)에서 보유 기관 수는 매수 신호 성적과 무관했고, 여러 기관이 새로 산 종목은 좋은 쪽이었지만 기준에 못 미쳤습니다. 참고 정보이며 매수 신호가 아닙니다.</p></details>
+    <p>2026-09-30 기준 보유를 SEC 13F 공시로 셉니다(공시 반영 2026-12-20). 분기 말 뒤 최대 45일 늦게 공개되고 매입 단가는 없습니다. 비중 1% 미만 보유는 세지 않습니다. 추정 평단은 주식이 늘어난 분기마다 그 분기 거래량 가중 평균가에 샀다고 보고 쌓은 값이고, 둘째 줄은 그 분기 최저가~최고가로 잡은 범위입니다. 괄호는 현재가 대비입니다. 그 투자자의 첫 13F 신고(가장 이르면 2013년) 전부터 들고 있던 종목은 매입가를 알 수 없어 「모름」입니다. 버크셔 실제 원가와 대조(2019~2021년)하면 장내에서 산 종목은 대부분 ±6% 안이었고, 판 뒤에는 10~16%까지 벌어졌습니다. 종목 코드가 바뀐 경우(구글→알파벳 등)는 이어서 계산합니다. 신주인수권 행사로 받은 주식은 크게 틀릴 수 있습니다. 유명 투자자 명단은 Dataroma, 집중 투자 기관은 보유 5~50종목·총액 5억 달러 이상인 기관입니다. 검증(2026-09-23, 11년 1만 건)에서 보유 기관 수는 매수 신호 성적과 무관했고, 여러 기관이 새로 산 종목은 좋은 쪽이었지만 기준에 못 미쳤습니다. 참고 정보이며 매수 신호가 아닙니다.</p></details>
 
 
 
