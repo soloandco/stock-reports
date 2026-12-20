@@ -16,7 +16,7 @@
     | 정크본드 수요 | 13.4 | 🔴 극공포 |
     | 안전자산 수요 | 93.6 | 💚 극탐욕 |
 
-<p class="m-fine">2026-12-19 23:07 UTC 기준 · 출처 <a href="https://edition.cnn.com/markets/fear-and-greed">CNN</a></p>
+<p class="m-fine">2026-12-20 23:25 UTC 기준 · 출처 <a href="https://edition.cnn.com/markets/fear-and-greed">CNN</a></p>
 
 ## 변동성
 
@@ -87,7 +87,7 @@
 
 ## 섹터 자금 흐름
 
-<p class="m-fine">최근 20일 거래량으로 본 돈의 방향입니다. 2026-12-19 23:07 UTC 기준</p>
+<p class="m-fine">최근 20일 거래량으로 본 돈의 방향입니다. 2026-12-20 23:26 UTC 기준</p>
 
 ### 미국 (S&P 500 섹터 ETF)
 
@@ -107,7 +107,7 @@
 
 ## 테마별 자금 흐름
 
-<p class="m-fine">돈이 어느 테마로 몰리는지 봅니다. 2026-12-19 23:07 UTC 기준</p>
+<p class="m-fine">돈이 어느 테마로 몰리는지 봅니다. 2026-12-20 23:26 UTC 기준</p>
 
 ### 미국 테마
 
@@ -120,17 +120,16 @@
 
 ## 거물 신규 매수 (13F)
 
-유명 투자자 83곳 중 **2명 이상이 이번 분기에 새로 산 종목** 17개 · 2026-09-30 기준 (분기 말 뒤 최대 45일 늦게 공개)
+유명 투자자 83곳 중 **2명 이상이 이번 분기에 새로 산 종목** 15개 · 2026-09-30 기준 (분기 말 뒤 최대 45일 늦게 공개)
 
-<div class="m-chips13"><span class="m-chip13">MDLN<small>6명</small></span><span class="m-chip13">SUNB<small>5명</small></span><span class="m-chip13">META<small>3명</small></span><span class="m-chip13">XOM<small>3명</small></span><span class="m-chip13">TMO<small>3명</small></span><span class="m-chip13">AMZN<small>2명</small></span><a class="m-chip13" href="../watchlist/NVDA/">NVDA<small>2명</small></a><span class="m-chip13">SE<small>2명</small></span><span class="m-chip13">DHR<small>2명</small></span><span class="m-chip13">MLM<small>2명</small></span></div>
+<div class="m-chips13"><span class="m-chip13">META<small>3명</small></span><span class="m-chip13">MDLN<small>3명</small></span><span class="m-chip13">XOM<small>3명</small></span><span class="m-chip13">TMO<small>3명</small></span><span class="m-chip13">AMZN<small>2명</small></span><a class="m-chip13" href="../watchlist/NVDA/">NVDA<small>2명</small></a><span class="m-chip13">SE<small>2명</small></span><span class="m-chip13">DHR<small>2명</small></span><span class="m-chip13">MLM<small>2명</small></span><a class="m-chip13" href="../watchlist/AVGO/">AVGO<small>2명</small></a></div>
 
 ??? note "누가 샀는지 보기"
 
     | 종목 | 새로 산 투자자 | 인원 |
     |------|----------------|-----:|
-    | **MDLN**<br>Medline Inc. | Abrams Bison Investments 5.8% · John Armitage 4.7% · Stephen Mandel 3.2% · ValueAct Capital 2.3% · Lee Ainslie 1.9% · Henry Ellenbogen 1.7% | 6 |
-    | **SUNB**<br>Sunbelt Rentals Holdings, Inc. | AKO Capital 15.8% · Abrams Bison Investments 7.6% · Ruane Cunniff 5.0% · Thomas Russo 4.9% · Dodge & Cox 2.1% | 5 |
     | **META**<br>Meta Platforms, Inc. | Daniel Loeb 10.5% · Stephen Mandel 5.9% · John Armitage 1.4% | 3 |
+    | **MDLN**<br>Medline Inc. | Abrams Bison Investments 5.8% · ValueAct Capital 2.3% · Lee Ainslie 1.9% | 3 |
     | **XOM**<br>ExxonMobil Holdings Corp | Arnold Van Den Berg 4.2% · Muhlenkamp 3.5% · First Eagle Investment Management 1.3% | 3 |
     | **TMO**<br>Thermo Fisher Scientific Inc. | Stephen Mandel 4.4% · Lee Ainslie 1.6% · John Armitage 1.4% | 3 |
     | **AMZN**<br>Amazon Com Inc | Stephen Mandel 9.1% · Valley Forge Capital 7.0% | 2 |
@@ -138,7 +137,8 @@
     | **SE**<br>Sea Ltd | Sarah Ketterer 10.1% · Howard Marks 1.6% | 2 |
     | **DHR**<br>Danaher Corp | Stephen Mandel 7.1% · Lee Ainslie 3.9% | 2 |
     | **MLM**<br>Martin Marietta Materials Inc | Bryan Lawrence 8.4% · Lee Ainslie 2.6% | 2 |
-    | 외 7종목 | | |
+    | [**AVGO**](watchlist/AVGO.md)<br>Broadcom | Valley Forge Capital 6.6% · Samantha McLemore 2.8% | 2 |
+    | 외 5종목 | | |
 
 <p class="m-fine">참고 정보이며 매수 신호가 아닙니다. 검증(2026-09-23, 11년 1만 건)에서 여러 기관이 새로 산 종목의 매수 신호는 성적이 좋은 쪽이었지만 기준에 못 미쳤습니다.</p>
 
