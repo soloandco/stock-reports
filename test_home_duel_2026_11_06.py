@@ -3,7 +3,20 @@ import json
 import re
 from pathlib import Path
 
+import pytest
+
 from sitegen import config as cfg, home
+
+
+@pytest.fixture(autouse=True)
+def _duel_on(monkeypatch):
+    monkeypatch.setattr(cfg, "DUEL_ENABLED", True)
+
+
+def test_stopped_duel_is_hidden(tmp_path, monkeypatch):
+    _write(tmp_path, monkeypatch, {"history": [{"date": "2026-12-21", "gpt": 10_000_000}]})
+    monkeypatch.setattr(cfg, "DUEL_ENABLED", False)
+    assert home._duel_box() == ""
 
 
 def _write(tmp_path, monkeypatch, current, old=None):

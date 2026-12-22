@@ -205,6 +205,8 @@ def _duel_rows(last: dict) -> str:
 
 def _duel_box() -> str:
     """홈 「AI 대결」: 시즌 수익률 순위. 이번 시즌 기록이 없으면 지난 시즌 결과."""
+    if not cfg.DUEL_ENABLED:
+        return ""
     state = _load_json(cfg.DUEL_STATE_JSON)
     if not state:
         return ""
