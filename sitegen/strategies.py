@@ -118,9 +118,8 @@ def _research_index(data: dict) -> str:
     periods = data.get("periods") or []
     if periods:
         active = common._STRAT_LABEL.get(data.get("active"), "스윙")
-        since = str(data.get("active_since") or "")[5:16].replace("T", " ")
         lines += ["## 방식별 기간 성적", "",
-                  f"지금 켜진 방식: {active} ({since}부터). 텔레그램에 「둘다」·「단타」·「스윙」, "
+                  f"기본 알림 방식: {active}. 전자책 단타는 과거 기록에 표시됩니다. 텔레그램에 "
                   "「RSI 켜」·「RSI 꺼」, 「권총 켜」·「권총 꺼」를 보내 바꿉니다.", "",
                   "| 기간 | 구분 | 끝남 | 거래당 |", "|---|---|---:|---:|"]
         for i, p in enumerate(periods):

@@ -192,12 +192,13 @@ def _load_sector_flow() -> "dict | None":
 
 
 def _fear_index_page(names=None, show_kr: bool = True) -> str:
-    """시장 현황: 공포·탐욕 → 변동성 → 섹터 → 테마 → 거물 매수 (2026-11-05 사용자 승인)."""
-    from sitegen import home, watch_pages
+    """시장 현황: 공포·탐욕 → 변동성 → 주요 이벤트 뒤 등락(11-26) → 섹터 → 테마 → 거물 매수 (2026-11-05 사용자 승인)."""
+    from sitegen import home, macro_events, watch_pages
     sector = _load_sector_flow()
     trade = _load_trade_report()
     names = names or {}
-    tail = [_TV_HEATMAP, "",
+    tail = [*macro_events.section(macro_events.load()),
+            _TV_HEATMAP, "",
             *_sector_flow_section(sector, show_kr),
             *_theme_flow_section(sector, show_kr),
             *_trade_report_section(trade),

@@ -37,7 +37,7 @@ def test_page_shows_only_pushed_recommendations_and_links_research():
 def test_research_page_keeps_period_table_and_switch_guide():
     md = gen._research_index(DATA)
     assert md.startswith("# 과거 비교 연구")
-    assert "지금 켜진 방식: 단타" in md and "09-18 17:49" in md
+    assert "기본 알림 방식: 단타" in md      # 11-20 단타 종료 뒤 문구
     assert "| 09-04~09-18 | 스윙(알림) | 3 · 진행 4 | -1.00R |" in md
     assert "| | 단타(기록만) | 0 | — |" in md
     assert "/200건" in md and "「RSI 켜」" in md
